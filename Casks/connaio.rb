@@ -1,6 +1,6 @@
 cask "connaio" do
-  version "2.5.10"
-  sha256 "017416ca5dc5d25d21ada2c3cece5cd27cd83f48a2460b2dd848921497e42b0a"
+  version "2.5.11"
+  sha256 "60d63c39df34ce4fa7ff23f24bbedf934df71c91482e3ebedb06281cffef761c"
 
   url "https://github.com/ryanzhangtianran/Connaio/releases/download/v#{version}/Connaio-#{version}-macos-arm64.dmg"
   name "Connaio"
